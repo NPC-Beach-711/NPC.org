@@ -1,0 +1,471 @@
+@charset "UTF-8";
+ul.MenuBarHorizontal {
+	font: 12px "Arial Bold";
+	text-align: center;
+	width: 800px;
+	padding: 0px;
+	background: #000000 center;
+	margin: auto;
+	color: #FFF;
+	min-height: 1px;
+	background-position: center;
+	float: inherit;
+}
+ul.MenuBarHorizontal a {
+	font: normal 12px Arial, Helvetica, sans-serif;
+	color: #FFFFFF;
+	background: #000 center;
+	display: block;
+	padding-top: 0.5em;
+	padding-bottom: 0.5em;
+	text-decoration: none;
+	padding-right: 19.25px;
+	padding-left: 19.25px;
+}
+/* Set the active Menu Bar with this class, currently setting z-index to accomodate IE rendering bug: http://therealcrisp.xs4all.nl/meuk/IE-zindexbug.html */
+ul.MenuBarActive
+{
+	z-index: 1000;
+}
+/* Menu item containers, position children relative to this container and are a fixed width */
+ul.MenuBarHorizontal li
+{
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+	font-size: 100%;
+	position: relative;
+	text-align: center;
+	cursor: default;
+	float: left;
+	text-indent: 0px;
+	width: auto; /* make this slightly narrower */
+	display: inline;
+	overflow: visible;
+}
+
+ul.MenuBarHorizontal ul
+{
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+	z-index: 1020;
+	cursor: default;
+	width: 118px;
+	position: absolute;
+	left: -1000em;
+	overflow: inherit;
+	text-align: left;
+	font: 100% Arial, Helvetica, sans-serif;
+	color: #000;
+	background: #FFFFFF;
+	display: inline;
+}
+/* Menu item containers are same fixed width as parent */
+ul.MenuBarHorizontal ul li
+{
+	width: 118px;
+	position: relative;
+	left: 0px;
+	top: 0px;
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: #000;
+	display: inline;
+≠}
+/* Submenu that is showing with class designation MenuBarSubmenuVisible, we set left to auto so it comes onto the screen below its parent menu item */
+ul.MenuBarHorizontal ul.MenuBarSubmenuVisible
+{
+	left: auto;
+	max-width: 800px;
+	text-align: left;
+}
+/* Menu items that have mouse over or focus have a blue background and white text */
+ul.MenuBarHorizontal a:hover, ul.MenuBarHorizontal a:focus
+{
+	background-color: #333333;
+	color: #CCCCCC;
+}
+/* Menu items that are open with submenus have the class designation MenuBarItemSubmenuHover and are set to use a "hover" background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarHorizontal a.MenuBarItemSubmenuHover
+{
+	background: 100% 50%;
+}
+/* Menu items that are open with submenus are set to MenuBarItemHover with a blue background and white text */
+ul.MenuBarHorizontal a.MenuBarItemHover, ul.MenuBarHorizontal a.MenuBarItemSubmenuHover, ul.MenuBarHorizontal a.MenuBarSubmenuVisible
+{
+	color: #000;
+	background: #939BC1;
+}
+/* Submenus should appear slightly overlapping to the right (95%) and up (-5%) */
+ul.MenuBarHorizontal ul ul
+{
+	position: absolute;
+	margin: 0% 0 0 100%;
+	text-align: left;
+	text-indent: 10px;
+	width: 170px;
+	cursor: default;
+}
+/* Submenu that is showing with class designation MenuBarSubmenuVisible, we set left to 0 so it comes onto the screen */
+ul.MenuBarHorizontal ul.MenuBarSubmenuVisible ul.MenuBarSubmenuVisible
+{
+	left: auto;
+	text-align: left;
+	text-indent: 10px;
+	top: 0px;
+}
+
+/*******************************************************************************
+
+ SUBMENU INDICATION: styles if there is a submenu under a given menu item
+
+ *******************************************************************************/
+
+/* Menu items that have a submenu have the class designation MenuBarItemSubmenu and are set to use a background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarHorizontal a.MenuBarItemSubmenu
+{
+	color: #fff;
+	background: #000 100% 50%;
+}
+/* Menu items that have a submenu have the class designation MenuBarItemSubmenu and are set to use a background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarHorizontal ul a.MenuBarItemSubmenu
+{
+	color: #ffffff;
+	background: #000 0% 50%;
+}
+/* Menu items that are open with submenus have the class designation MenuBarItemSubmenuHover and are set to use a "hover" background image positioned on the far left (95%) and centered vertically (50%) */
+ul.MenuBarHorizontal ul a.MenuBarItemSubmenuHover
+{
+	background: #939BC1 100% 50%;
+	color: #000;
+}
+
+/*******************************************************************************
+
+ BROWSER HACKS: the hacks below should not be changed unless you are an expert
+
+ *******************************************************************************/
+
+/* HACK FOR IE: to make sure the sub menus show above form controls, we underlay each submenu with an iframe */
+ul.MenuBarHorizontal iframe
+{
+	position: absolute;
+	z-index: 1010;
+}
+/* HACK FOR IE: to stabilize appearance of menu items; the slash in float is to keep IE 5.0 from parsing */
+@media screen, projection
+{
+	ul.MenuBarHorizontal li.MenuBarItemIE
+	{
+	display: inline;
+	f\loat: inherit;
+	background: #FFF;
+	}
+}
+
+/*******************************************************************************
+
+ DESIGN INFORMATION: describes color scheme, borders, fonts
+
+ *******************************************************************************/
+
+/* Submenu containers have borders on all sides */
+ul.MenuBarHorizontal ul
+{
+	position: absolute;
+}
+/* Submenus should appear below their parent (top: 0) with a higher z-index, but they are initially off the left side of the screen (-1000em) */
+ 
+li#home
+{
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 72px;
+}
+
+li#antitrust {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 130px;
+	display: inline;
+}
+
+li#background {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 144px;
+	display: inline;
+}
+
+li#coordsub {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 130px;
+	display: inline;
+}
+
+li#committee {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 108px;
+	display: inline;
+}
+
+li#execcomm {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 108px;
+	display: inline;
+}
+
+li#reference {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 108px;
+	display: inline;
+}
+
+li#supplytg {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 250px;
+	display: inline;
+	border-top: 1px solid #FC6;
+}
+
+li#demandtg {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 250px;
+	display: inline;
+	border-top: 1px solid #FC6;
+}
+
+li#technologytg {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 300px;
+	display: inline;
+	border-top: 1px solid #FC6;
+}
+
+li#submenustgdtg {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 250px;
+	display: inline;
+}
+
+li#submenuttg {
+	font-size: 100%;
+	background: #000;
+	text-align: center;
+	text-indent: 0px;
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	list-style: none;
+	position: relative;
+	cursor: default;
+	background-color: #000;
+	width: 300px;
+	display: inline;
+}
+	
+.newsHeadline {
+	font: bolder normal 18px/24px Arial, Helvetica, sans-serif;
+	text-transform: uppercase;
+	color: #000;
+	text-align: center;
+	padding-top: 0px;
+}
+
+#newsHeadlineCtr {
+	text-align: center;
+}
+
+contactInfo {
+	font: normal 16px/20px "Times New Roman", Times, serif;
+	color: #000;
+	text-align: center;
+}
+
+.contactInfo {
+	font: 14px/18px Arial, Helvetica, sans-serif;
+	color: #000;
+	text-align: center;
+	padding-top: 2px;
+}
+
+.h1top {
+	font: bolder 18px Arial, Helvetica, sans-serif;
+	text-transform: uppercase;
+	color: #000;
+	float: left;
+	margin-left: 0px;
+}
+
+.image {
+	float: right;
+	margin-bottom: 10px;
+	margin-left: 15px;
+	white-space: pre;
+}
+
+.Ktext {
+	color: #000;
+	font-weight: normal;
+}
+
+.mainContent {
+}
+
+.returnTop {
+	font: italic 12px/15px Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	text-align: right;
+}
+
+.inpageLinks {
+	font: 14px/18px Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	text-align: center;
+}
+
+.hardtruthsblurb {
+	background:url(images/npc_header2.png) no-repeat top;
+	width:760px;
+	margin:10px auto;
+	height:355px;
+	padding-top:20px;
+}
+
+.oneColLiqCtrHdr #container #mainContent hardtruthsblurb {
+	background:url(images/npc_header2.png) top no-repeat;
+	width:760px;
+	margin:10px auto;
+	height:355px;
+	padding-top:30px;
+}
+
+.submenu {
+	width: 170px;
+	background: #FFF;
+	color: #333;
+	text-align: left;
+	padding-left: 10px;
+}
+.bodytextFL {
+	text-decoration: none;
+	background-position: left;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+.bodytextFR {
+	background-position: right;
+	padding-right: 20px;
+	padding-left: 20px;
+}
+.titleboldcaps {
+	font-weight: bolder;
+	text-transform: uppercase;
+}

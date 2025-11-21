@@ -1,0 +1,160 @@
+<html>
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=ISO-8859-1">
+		<meta name="generator" content="Adobe GoLive 5">
+		<title>National Petroleum Council Table of Contents</title>
+		<csscriptdict>
+			<script><!--
+CSInit = new Array;
+function CSScriptInit() {
+if(typeof(skipPage) != "undefined") { if(skipPage) return; }
+idxArray = new Array;
+for(var i=0;i<CSInit.length;i++)
+	idxArray[i] = i;
+CSAction2(CSInit, idxArray);}
+CSAg = window.navigator.userAgent; CSBVers = parseInt(CSAg.charAt(CSAg.indexOf("/")+1),10);
+function IsIE() { return CSAg.indexOf("MSIE") > 0;}
+function CSIEStyl(s) { return document.all.tags("div")[s].style; }
+function CSNSStyl(s) { return CSFindElement(s,0); }
+function CSFindElement(n,ly) { if (CSBVers < 4) return document[n];
+	var curDoc = ly ? ly.document : document; var elem = curDoc[n];
+	if (!elem) { for (var i=0;i<curDoc.layers.length;i++) {
+		elem = CSFindElement(n,curDoc.layers[i]); if (elem) return elem; }}
+	return elem;
+}
+
+function CSClickReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return true; // dont follow link
+	else return false; // dont follow link
+}
+
+function CSButtonReturn () {
+	var bAgent = window.navigator.userAgent; 
+	var bAppName = window.navigator.appName;
+	if ((bAppName.indexOf("Explorer") >= 0) && (bAgent.indexOf("Mozilla/3") >= 0) && (bAgent.indexOf("Mac") >= 0))
+		return false; // follow link
+	else return true; // follow link
+}
+
+CSIm = new Object();
+function CSIShow(n,i) {
+	if (document.images) {
+		if (CSIm[n]) {
+			var img = (!IsIE()) ? CSFindElement(n,0) : document[n];
+			if (img && typeof(CSIm[n][i].src) != "undefined") {img.src = CSIm[n][i].src;}
+			if(i != 0)
+				self.status = CSIm[n][3];
+			else
+				self.status = " ";
+			return true;
+		}
+	}
+	return false;
+}
+function CSILoad(action) {
+	im = action[1];
+	if (document.images) {
+		CSIm[im] = new Object();
+		for (var i=2;i<5;i++) {
+			if (action[i] != '') { CSIm[im][i-2] = new Image(); CSIm[im][i-2].src = action[i]; }
+			else CSIm[im][i-2] = 0;
+		}
+		CSIm[im][3] = action[5];
+	}
+}
+CSStopExecution = false;
+function CSAction(array) { 
+	return CSAction2(CSAct, array);
+}
+function CSAction2(fct, array) { 
+	var result;
+	for (var i=0;i<array.length;i++) {
+		if(CSStopExecution) return false; 
+		var actArray = fct[array[i]];
+		if (actArray == null) return false;
+		var tempArray = new Array;
+		for(var j=1;j<actArray.length;j++) {
+			if((actArray[j] != null) && (typeof(actArray[j]) == "object") && (actArray[j].length == 2)) {
+				if(actArray[j][0] == "VAR") {
+					tempArray[j] = CSStateArray[actArray[j][1]];
+				}
+				else {
+					if(actArray[j][0] == "ACT") {
+						tempArray[j] = CSAction(new Array(new String(actArray[j][1])));
+					}
+				else
+					tempArray[j] = actArray[j];
+				}
+			}
+			else
+				tempArray[j] = actArray[j];
+		}			
+		result = actArray[0](tempArray);
+	}
+	return result;
+}
+CSAct = new Object;
+
+
+// --></script>
+		</csscriptdict>
+		<csactiondict>
+			<script><!--
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button5',/*URL*/'images/homegifs/welcome1.gif',/*URL*/'images/homegifs/welcome2.gif',/*URL*/'images/homegifs/welcome3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button',/*URL*/'images/homegifs/background1.gif',/*URL*/'images/homegifs/background2.gif',/*URL*/'images/homegifs/background3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button2',/*URL*/'images/homegifs/members1.gif',/*URL*/'images/homegifs/members2.gif',/*URL*/'images/homegifs/members3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button3',/*URL*/'images/homegifs/reports1.gif',/*URL*/'images/homegifs/reports2.gif',/*URL*/'images/homegifs/reports3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button4',/*URL*/'images/homegifs/links1.gif',/*URL*/'images/homegifs/links2.gif',/*URL*/'images/homegifs/links3.gif','');
+CSInit[CSInit.length] = new Array(CSILoad,/*CMP*/'button6',/*URL*/'images/homegifs/contact1.gif',/*URL*/'images/homegifs/contact2.gif',/*URL*/'images/homegifs/contact3.gif','');
+
+// --></script>
+		</csactiondict>
+	</head>
+
+	<body bgcolor="#003399" onload="CSScriptInit();" text="white" link="white" alink="white" vlink="yellow">
+		<div align="center">
+			<table border="0" cellpadding="0" cellspacing="2" width="120">
+				<tr>
+					<td>
+						<div align="center">
+							<p><img src="images/homegifs/NPC-head.gif" width="140" height="75" border="0"></p>
+						</div>
+						<hr width="90" size="4" color="#FFFF00">
+						<p><csobj w="100" h="23" t="Button" ht="images/homegifs/welcome2.gif" cl="images/homegifs/welcome3.gif"><a href="view.html" onmouseover="return CSIShow(/*CMP*/'button5',1)" onmouseout="return CSIShow(/*CMP*/'button5',0)" onclick="CSIShow(/*CMP*/'button5',2);return CSButtonReturn()"><img src="images/homegifs/welcome1.gif" width="100" height="23" name="button5" border="0"></a></csobj></p>
+						<p><csobj w="100" h="23" t="Button" ht="images/homegifs/background2.gif" cl="images/homegifs/background3.gif"><a href="background.html" onmouseover="return CSIShow(/*CMP*/'button',1)" onmouseout="return CSIShow(/*CMP*/'button',0)" onclick="CSIShow(/*CMP*/'button',2);return CSButtonReturn()"><img src="images/homegifs/background1.gif" width="100" height="23" name="button" border="0"></a></csobj></p>
+						<p><csobj w="100" h="24" t="Button" ht="images/homegifs/members2.gif" cl="images/homegifs/members3.gif"><a href="#" onmouseover="return CSIShow(/*CMP*/'button2',1)" onmouseout="return CSIShow(/*CMP*/'button2',0)" onclick="CSIShow(/*CMP*/'button2',2);return CSButtonReturn()"><img src="images/homegifs/members1.gif" width="100" height="24" name="button2" border="0"></a></csobj></p>
+						<font size="+2" color="red">&#149;</font> <font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b><a href="../members/byName.html" target="view">By Name</a> <br>
+							</b></font><font size="+2" color="red">&#149;</font> <font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../members/byCat.html" target="view"><b>By Category<br>
+								</b></a></font><font size="+2" color="red">&#149;</font> <font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b><a href="../members/byCom.html" target="view">By Company</a> </b></font>
+						<p><csobj w="100" h="23" t="Button" ht="images/homegifs/reports2.gif" cl="images/homegifs/reports3.gif"><a href="#" onmouseover="return CSIShow(/*CMP*/'button3',1)" onmouseout="return CSIShow(/*CMP*/'button3',0)" onclick="CSIShow(/*CMP*/'button3',2);return CSButtonReturn()"><img src="images/homegifs/reports1.gif" width="100" height="23" name="button3" border="0"></a></csobj></p>
+						<dl>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/epandp.html" target="view">Emergency Planning and</a></font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/epandp.html" target="view">Preparedness</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/eo.html" target="view">Energy Outlook</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/ei.html" target="view">Environmental Issues</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/ng.html" target="view">Natural Gas</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/refining.html" target="view">Refining</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/Research.html" target="view">Research</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/rd.html" target="view">Resource Development</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/storage.html" target="view">Storage</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/spr.html" target="view">Strategic Petroleum Reserve</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/trans.html" target="view">Transportation</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="../reports/rby.html" target="view">Reports by Year</a></font>
+							<dt><font color="red">&#149;</font> <font size=-1 color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="orderpub.html" target="view">Ordering Information</a></font>
+							<dt><font color="white" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"></p></font>
+						</dl>
+						<p><csobj w="100" h="23" t="Button" ht="images/homegifs/links2.gif" cl="images/homegifs/links3.gif"><a href="#" onmouseover="return CSIShow(/*CMP*/'button4',1)" onmouseout="return CSIShow(/*CMP*/'button4',0)" onclick="CSIShow(/*CMP*/'button4',2);return CSButtonReturn()"><img src="images/homegifs/links1.gif" width="100" height="23" name="button4" border="0"></a></csobj></p>
+						<p><csobj w="100" h="23" t="Button" ht="images/homegifs/contact2.gif" cl="images/homegifs/contact3.gif"><a href="#" onmouseover="return CSIShow(/*CMP*/'button6',1)" onmouseout="return CSIShow(/*CMP*/'button6',0)" onclick="CSIShow(/*CMP*/'button6',2);return CSButtonReturn()"><img src="images/homegifs/contact1.gif" width="100" height="23" name="button6" border="0"></a></csobj></p>
+						<p></p>
+					</td>
+				</tr>
+			</table>
+		</div>
+		<p></p>
+		<p></p>
+	</body>
+
+</html>

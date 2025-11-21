@@ -1,0 +1,62 @@
+<HTML><HEAD><TITLE>Feedback Form Demo</TITLE>
+</HEAD>
+
+<BODY link="#0000FF" vlink="#0000FF" alink="#FF0000" bgcolor="#FFFFFF">
+		<div align="left">
+			<table border="0" cellpadding="0" cellspacing="2" width="540">
+				<tr height="60">
+					<td width="536" height="60" valign="top">
+						<div align="center">
+							<img src="subscribe.gif" width="143" height="34" border="0"></div>
+					</td>
+				</tr>
+				<tr>
+					<td width="536">
+						<div align="center">
+							<p align="center">Please use the following form to subscribe or unsubscribe<br>
+								to the National Petroleum Council&rsquo;s electronic news releases.</p>
+						</div>
+					</td>
+				</tr>
+			</table>
+		</div>
+		<FORM method=post action="../cgi-bin/feedback.pl">
+		<table border="0" cellpadding="0" cellspacing="2" width="540">
+			<tr>
+				<td>
+					<div align="center">
+						<table>
+							<tr>
+								<td align="right"><b>Name:</b></td>
+								<td><input name=name size=50></td>
+							</tr>
+							<tr>
+								<td align="right"><b>E-mail address:</b></td>
+								<td><input name=email size=50></td>
+							</tr>
+							<tr>
+								<td align="right"><b>Subject Matter:</b></td>
+								<td><select name=type size="1">
+										<option>Subscribe</option>
+											<option>Unsubscribe</option>
+											<option>Other</option>
+										</select></td>
+							</tr>
+							<tr>
+								<td valign="top" align="right"><b>Comment:</b></td>
+								<td><textarea name=comments rows=5 cols=50 wrap=physical></textarea></td>
+							</tr>
+							<tr>
+								<td colspan=2 align=center></td>
+							</tr>
+							<tr>
+								<td colspan=2 align=center><input type=submit value="Submit"> <input type=reset value="Reset"></td>
+							</tr>
+						</table>
+					</div>
+				</td>
+			</tr>
+		</table>
+		</FORM>
+	</BODY>
+</HTML>

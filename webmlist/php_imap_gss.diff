@@ -1,0 +1,44 @@
+--- ../017/php-4.2.3/ext/imap/php_imap.c	Thu Sep 12 13:20:12 2002
++++ ./php-4.2.3/ext/imap/php_imap.c	Mon Dec 16 17:19:27 2002
+@@ -75,6 +75,11 @@
+ 
+ #undef HAVE_IMAP_SSL /* ANDREW LOCAL */
+ 
++/* ANDREW LOCAL */
++PHP_INI_BEGIN()
++PHP_INI_ENTRY("imap_use_gss", "false", PHP_INI_SYSTEM, NULL)
++PHP_INI_END()
++
+ /* {{{ imap_functions[]
+  */
+ function_entry imap_functions[] = {
+@@ -422,6 +427,8 @@
+ 
+ 	ZEND_INIT_MODULE_GLOBALS(imap, php_imap_init_globals, NULL)
+ 
++	REGISTER_INI_ENTRIES();
++
+ #ifndef PHP_WIN32
+ 	mail_link(&unixdriver);		/* link in the unix driver */
+ 	mail_link(&mhdriver);		/* link in the mh driver */
+@@ -438,6 +445,10 @@
+ 	mail_link(&mtxdriver);		/* link in the mtx driver */
+ 	mail_link(&dummydriver);	/* link in the dummy driver */
+ 
++	if(INI_BOOL("imap_use_gss")) {
++	    auth_link(&auth_gss);		/* ANDREW LOCAL */
++	}
++
+ #ifndef PHP_WIN32
+ 	auth_link(&auth_log);		/* link in the log authenticator */
+ 	auth_link(&auth_md5);       /* link in the cram-md5 authenticator */ 
+@@ -657,6 +668,9 @@
+ 		mail_free_stringlist(&IMAPG(imap_alertstack));
+ 		IMAPG(imap_alertstack) = NIL;
+ 	}
++
++	UNREGISTER_INI_ENTRIES();
++
+ 	return SUCCESS;
+ }
+ /* }}} */

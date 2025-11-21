@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svnroot/pnews/!svn/ver/577/trunk/pnews/examples
+END
+nntp-test.php
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svnroot/pnews/!svn/ver/510/trunk/pnews/examples/nntp-test.php
+END
+config.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svnroot/pnews/!svn/ver/577/trunk/pnews/examples/config.inc.php
+END
+dot_htaccess
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svnroot/pnews/!svn/ver/522/trunk/pnews/examples/dot_htaccess
+END
+robots.txt
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svnroot/pnews/!svn/ver/494/trunk/pnews/examples/robots.txt
+END
+newsgroups-twbbs.lst
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svnroot/pnews/!svn/ver/569/trunk/pnews/examples/newsgroups-twbbs.lst
+END
+newsgroups.lst
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svnroot/pnews/!svn/ver/569/trunk/pnews/examples/newsgroups.lst
+END

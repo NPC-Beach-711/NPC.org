@@ -1,0 +1,39 @@
+<HTML><HEAD><TITLE>Feedback Form Demo</TITLE>
+</HEAD>
+
+<BODY link="#0000FF" vlink="#0000FF" alink="#FF0000" bgcolor="#FFFFFF">
+<p align="center"><img border="0" src="contact.gif" width="184" height="54">
+<p align="center">Please use the following form to send us a comment or send
+email to <a href="mailto:info@npc.org">info@npc.org</a>.</p>
+<p align="center">&nbsp;</p>
+
+<FORM method=post action="../../cgi-bin/cipcontact.pl">
+<center>
+<table>
+<TR>
+  <TD align="right"><b>Name:</b></TD>
+  <TD><INPUT name=name size=40></TD>
+</TR><TR>
+  <TD align="right"><b>Email address:</b></TD>
+  <TD><INPUT name=email size=40></TD>
+</TR><TR>
+  <TD align="right"><b>Subject Matter:</b></TD>
+  <TD><SELECT name=type size="1">
+    <OPTION>Comment
+    <OPTION>Question
+    <OPTION>Suggestion
+    <OPTION>Other
+  </SELECT></TD>
+</TR><TR>
+  <TD valign="top" align="right"><b>Feedback:</b></TD>
+  <TD><TEXTAREA name=comments rows=5 cols=50 wrap=physical></TEXTAREA></TD>
+</TR><TR>
+  <TD colspan=2 align=center></TD>
+</TR><TR>
+  <TD colspan=2 align=center><INPUT type=submit value="Submit"> <INPUT type=reset value="Reset"></TD>
+</TR>
+</TABLE>
+</CENTER>
+</FORM>
+</BODY>
+</HTML>

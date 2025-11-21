@@ -1,0 +1,118 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family: 'Roboto', sans-serif; 
+	/*background-image: url('/images/background2.png'); */
+	background-repeat: no-repeat;
+	/*background-size: 100%;*/
+/* font-family: 'Arial', sans-serif; */
+}
+
+.whitetext {
+	/*color: white;*/
+}
+
+.textbackground {
+	background-color: #E0EFF0;
+}
+
+/* .textbackground > h1,h2,h3,h4,p {
+	padding: 10px 10px 10px 10px;
+} */
+
+ul.nodecoration {
+	list-style: none;
+}
+
+#navbarSupportedContent .nav-item {
+	align-content: right;
+}
+
+.masthead {
+	position: relative;
+}
+
+.masthead img {
+	opacity: 50%;
+}
+
+.textoverprint {
+	position: absolute;
+	top: 50px;
+	left: 0px;
+	width: 100%;
+	color: black;
+	opacity: 100%;
+	z-index: 10;
+	
+}
+.card-header {
+	padding: 0px 0px 0px 0px;
+}
+
+.card-body {
+	padding: 0.5rem;
+}
+
+.btn-link {
+	color: black;
+}
+
+.btn-link:hover {
+	color: #001822;
+	text-decoration: none;
+}
+h2.mb-0 {
+	line-height: 0.8;
+	color: black;
+}
+
+h2.mb-0:hover {
+	text-decoration: none;
+	background-color: #999999;
+}
+
+.infoslider {
+	background-color: #cccccc;
+}
+
+h1, h2 {
+	font-weight: 900;
+	color: black;
+}
+
+h3, h4 {
+	font-weight: 500;
+}
+
+p, li {
+	color: black;
+	font-size: 0.9em;
+}
+.btn-airy {
+	margin-top: 5px;
+}
+
+.bgdark {
+	background-color: #0B4499;
+}
+
+.btn-primary {
+	background-color: #007DB6;
+}
+
+.carousel-indicators > li {
+	background-color: black;
+	opacity: 50%;
+	z-index: 10;
+	width: 15px;
+	height: 15px;
+	border-radius: 50%;
+}
+.mx-auto{
+	text-align : center !important;
+}
+.nodecoration{
+	padding-inline-start:0px;
+}

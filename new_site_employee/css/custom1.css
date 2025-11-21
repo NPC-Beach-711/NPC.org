@@ -1,0 +1,67 @@
+.outsideNav{
+	display: none;
+}
+.insideNav{
+	display: block;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, .65)!important;
+}
+
+.navbar-dark .navbar-nav .active>.nav-link, .navbar-dark .navbar-nav .nav-link.active, .navbar-dark .navbar-nav .nav-link.show, .navbar-dark .navbar-nav .show>.nav-link {
+    color: #fff!important;
+}
+
+.navbar-dark .navbar-nav .nav-link:focus, .navbar-dark .navbar-nav .nav-link:hover {
+    color: rgba(255, 255, 255, .85)!important;
+}
+
+.badge-primary{
+	background-color: #C64A4B;
+}
+
+a.badge-primary:focus, a.badge-primary:hover {
+    color: #fff;
+    background-color: #0086BE;
+}
+
+.w10{
+	width: 15%;
+}
+
+.w100{
+	width: 100%;
+}
+
+.w80{
+	width: 80%;
+}
+
+.font_size{
+	font-size:1.2em;
+}
+
+
+@media only screen 
+and (min-device-width : 767px)  { 
+	/* STYLES GO HERE */
+	.outsideNav{
+    display: block;
+    margin-left: 48%;
+	}
+	.insideNav{
+		display: none;
+	}
+}
+@media only screen 
+and (max-device-width : 768px)  { 
+	/* STYLES GO HERE */
+	.outsideNav{
+    display: none;
+    /* margin-left: 55%; */
+	}
+	.insideNav{
+		display: block;
+	}
+}

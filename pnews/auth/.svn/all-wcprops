@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth
+END
+pop3.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/pop3.inc.php
+END
+sample.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/sample.inc.php
+END
+mail.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/mail.inc.php
+END
+nntps.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/nntps.inc.php
+END
+pop3s.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/pop3s.inc.php
+END
+mysql.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/mysql.inc.php
+END
+pgsql.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/pgsql.inc.php
+END
+ftp.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/ftp.inc.php
+END
+phpbb.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/phpbb.inc.php
+END
+ftps.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/ftps.inc.php
+END
+nntp.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/nntp.inc.php
+END
+ldap.inc.php
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svnroot/pnews/!svn/ver/569/trunk/pnews/auth/ldap.inc.php
+END

@@ -1,0 +1,7 @@
+AuthType Basic
+AuthName "Password Required" 
+AuthUserFile /usr/local/plesk/apache/vhosts/npc.org/httpdocs/tgr/.passwd
+
+<Limit GET>
+require valid-user
+</Limit> 

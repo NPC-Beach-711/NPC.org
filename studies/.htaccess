@@ -1,0 +1,8 @@
+AuthUserFile /home/httpd/vhosts/npc.org/httpdocs/studies/.htpasswd
+AuthGroupFile /dev/null
+AuthName npc
+AuthType Basic
+
+<Limit GET>
+require user npc21cng chris
+</Limit>

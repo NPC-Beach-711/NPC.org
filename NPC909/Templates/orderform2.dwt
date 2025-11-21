@@ -1,0 +1,204 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>National Petroleum Council</title>
+<!-- TemplateEndEditable -->
+<!-- TemplateBeginEditable name="head" -->
+<!-- TemplateEndEditable -->
+<style type="text/css">
+<!--
+h1   {
+	padding: 20px 0 0px;
+	font: bolder 18px Arial, Helvetica, sans-serif;
+	color: #039;
+	margin-top: 5px;
+	text-transform: uppercase;
+	text-align: left;
+}
+h2 {
+	font: italic bold normal 16px/19px Arial, Helvetica, sans-serif;
+	color: #039;
+	padding-top: 3px;
+}
+bodytext {
+	font: 14px "Times New Roman", Times, serif;
+	color: #000000;
+}
+body {
+	font: 100% Verdana, Arial, Helvetica, sans-serif;
+	background: #E2F0EF;
+	margin: 0; /* it's good practice to zero the margin and padding of the body element to account for differing browser defaults */
+	padding: 0;
+	text-align: center; /* this centers the container in IE 5* browsers. The text is then set to the left aligned default in the #container selector */
+	color: #000000;
+}
+npclogo {
+	background: center center;
+	padding-top: 10px;
+	text-align: center;
+	margin-top: 10px;
+	top: 10px;
+	bottom: 10px;
+}
+
+.news {
+	font: bold normal 14px/20px Arial, Helvetica, sans-serif;
+	color: #000;
+	background: #c9f0f0;
+	padding: 5px 20px;
+	text-transform: none;
+	float: none;
+	margin-top: 10px;
+	border: thin solid #039;
+}
+.oneColLiqCtrHdr #container {
+	width: 800px;  /* this will create a container 80% of the browser width */
+	background: #FFFFFF;
+	margin: 0 auto; /* the auto margins (in conjunction with a width) center the page */
+	border: 0;
+	text-align: left; /* this overrides the text-align: center on the body element. */
+}
+.oneColLiqCtrHdr #header {
+	background: #039;
+	padding: 0 0px;  /* this padding matches the left alignment of the elements in the divs that appear beneath it. If an image is used in the #header instead of text, you may want to remove the padding. */
+}
+.oneColLiqCtrHdr #mainContent {
+	padding: 10px 20px 0; /* remember that padding is the space inside the div box and margin is the space outside the div box */
+	background: #FFFFFF;
+	font: 16px/19px "Times New Roman", Times, serif;
+}
+.oneColLiqCtrHdr #footer {
+	padding: 0 20px 5px 20px; /* this padding matches the left alignment of the elements in the divs that appear above it. */
+	background:#FFFFFF;
+	font: 70% Arial, Helvetica, sans-serif;
+	color: #666666;
+	text-decoration: none;
+	text-align: right;
+} 
+
+.oneColLiqCtrHdrScreenwide {
+	padding: 10px 0px 1px;
+	float: none;
+	height: auto;
+	width: 100%;
+	background: #039;
+	color: #FFF;
+	text-align: center;
+}
+
+#contactInfo title {
+	color: #039;
+}
+
+.h1center {
+	font: bold 18px/24px Arial, Helvetica, sans-serif;
+	color: #039;
+	text-decoration: none;
+	text-align: center;
+	padding-bottom: 6px;
+	list-style: none;
+	position: relative;
+	text-indent: 0px;
+	text-transform: uppercase;
+}
+
+.formTextCtrB {
+	font-weight: bold;
+	border: 1px solid #000;
+	text-align: center;
+}
+-->
+</style>
+</head>
+
+<body class="oneColLiqCtrHdr">
+
+   <div class="oneColLiqCtrHdrScreenwide">
+     <p><img src="../images/NPCtext-bluebkgd2.gif" alt="NPCtextlogo" width="721" height="74" border="0" /><background color=#003399"></p>
+</div>
+ 
+ <div id="container">
+   <div id="mainContent">
+     <form id="form1" name="form1" method="post" action="">
+       <p class="h1center">Order NPC Publications</p>
+       <table width="760" border="0" cellspacing="0" cellpadding="3">
+         <tr>
+           <td>Name: </td>
+           <td colspan="3"><input type="text" name="name" id="name" tabindex="1" /></td>
+         </tr>
+         <tr>
+           <td>Title: </td>
+           <td colspan="3"><input type="text" name="title" id="title" tabindex="2" /></td>
+         </tr>
+         <tr>
+           <td>Organization: </td>
+           <td colspan="3"><input type="text" name="organization" id="organization" tabindex="3" /></td>
+         </tr>
+         <tr>
+           <td>Street address: </td>
+           <td colspan="3"><input type="text" name="street" id="street" tabindex="4" /></td>
+         </tr>
+         <tr>
+           <td>City:</td>
+           <td colspan="3"><input type="text" name="city" id="city" tabindex="5" /></td>
+         </tr>
+         <tr>
+           <td>State:</td>
+           <td><input type="text" name="state" id="state" tabindex="6" /></td>
+           <td>Zip code: </td>
+           <td><input type="text" name="zip" id="zip"  tabindex="7"/></td>
+         </tr>
+         <tr>
+           <td>Telephone: </td>
+           <td colspan="3"><input type="text" name="phone" id="phone" tabindex="8" /></td>
+         </tr>
+       </table>
+       <p>&nbsp;</p>
+       <table width="760" border="1" cellspacing="0" cellpadding="3">
+  <tr class="formTextCtrB">
+    <td>Title of<br />
+      Publication</td>
+    <td>Quantity<br />
+      Ordered</td>
+    <td>Price per<br />
+      Volume</td>
+    <td>Total</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+     </form>
+   </div>
+  <div id="footer">
+    <p>Updated
+      <!-- #BeginDate format:Am3 -->10/27/2009<!-- #EndDate -->
+      <!-- end #footer -->
+  </p>
+  </div>
+<!-- end #container --></div>
+</body>
+</html>
